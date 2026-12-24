@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- SPDX-FileCopyrightText: 2026 Pedro Sordo Martínez <amurlaniakea@gmail.com>
+     SPDX-License-Identifier: AGPL-3.0-or-later -->
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>geodesic-caustics</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><h1 data-t="title"></h1><span><select id="lang" aria-label="Language"><option value="es">Español</option><option value="fr">Français</option><option value="en">English</option></select> <button id="theme">◐</button></span></header>
+<p class="lema">«Tecnósfera al servicio de la Biósfera.» — «La Paz Es El Camino.»</p>
+<p data-t="intro"></p>
+<div class="bar">
+<label><span data-t="surf"></span> <select id="S"><option value="bump" data-t="bump"></option><option value="saddle" data-t="saddle"></option><option value="torus" data-t="torus"></option></select></label>
+<label><span data-t="amp"></span> <input id="A" type="range" min="0" max="3" step=".05" value="2.2"></label>
+<label><span data-t="pos"></span> <input id="P" type="range" min="-1" max="1" step=".01" value="0"></label>
+<label><span data-t="num"></span> <input id="N" type="range" min="7" max="81" step="2" value="41"></label>
+<label><span data-t="len"></span> <input id="L" type="range" min=".1" max="14" step=".05" value="8"></label>
+<label><span data-t="sel"></span> <input id="R" type="range" min="0" max="1" step=".005" value=".5"></label>
+<button id="play"></button>
+</div>
+<div class="grid">
+<section><h2 data-t="v3"></h2><canvas id="c3" width="600" height="460"></canvas></section>
+<section><h2 data-t="v2"></h2><canvas id="c2" width="600" height="460"></canvas></section>
+<section><h2 data-t="vj"></h2><canvas id="cj" width="600" height="220"></canvas></section>
+<section><h2 data-t="vk"></h2><canvas id="ck" width="600" height="220"></canvas></section>
+</div>
+<p data-t="legend"></p>
+<h2 data-t="h1"></h2><p data-t="p1"></p>
+<p>x″ᵏ + Γᵏᵢⱼ x′ⁱ x′ʲ = 0 &nbsp; · &nbsp; J″ + K(γ(s)) J = 0, J(0)=0, J′(0)=1</p>
+<h2 data-t="h2"></h2><p data-t="p2"></p>
+<details><summary data-t="h3"></summary><p data-t="p3"></p></details>
+<h2 data-t="refs"></h2>
+<ul>
+<li>V. I. Arnold, <i>Singularities of Caustics and Wave Fronts</i>, Kluwer, 1990. <a href="https://doi.org/10.1007/978-94-011-3330-2">DOI 10.1007/978-94-011-3330-2</a></li>
+<li>M. V. Berry, C. Upstill, “Catastrophe optics”, <i>Progress in Optics</i> 18, 257–346, 1980. <a href="https://doi.org/10.1016/S0079-6638(08)70215-4">DOI 10.1016/S0079-6638(08)70215-4</a></li>
+<li>J. Gravesen, S. Markvorsen, R. Sinclair, M. Tanaka, “The cut locus of a torus of revolution”, <i>Asian J. Math.</i> 9, 103–120, 2005. <a href="https://projecteuclid.org/euclid.ajm/1118689228">Project Euclid</a></li>
+<li>M. P. do Carmo, <i>Riemannian Geometry</i>, Birkhäuser, 1992.</li>
+</ul>
+<footer><p><a href="https://dev.to/magopredator" target="_blank" rel="noopener me"><b style="color:#2fbf71">MagoPredator</b> <b style="color:#e5484d">SPAIN</b></a> · Pedro Sordo Martínez · AGPL-3.0-or-later · <a href="https://github.com/amurlaniakea/geodesic-caustics">GitHub</a></p></footer>
+<script src="js/i18n.js"></script>
+<script src="js/geometry.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
