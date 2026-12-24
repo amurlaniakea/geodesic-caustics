@@ -6,6 +6,8 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 [Español](#español) | [English](#english) | [Français](#français)
 
+![geodesic-caustics: captura / screenshot / capture](docs/screenshot.png)
+
 ## Español
 
 Laboratorio visual de flujo geodésico, cáusticas y geometría diferencial. Sin dependencias.
